@@ -2831,5 +2831,752 @@ const LESSONS = [
     "traduccion_generada": true
    }
   ]
+ },
+ {
+  "id": 11,
+  "titulo": "现在几点",
+  "titulo_pinyin": "Xiànzài jǐ diǎn",
+  "titulo_es": "¿Qué hora es?",
+  "fuente": "HSK1-L11.pptx",
+  "vocabulario": [
+   {
+    "caracter": "现在",
+    "pinyin": "xiànzài",
+    "significado": "ahora",
+    "tipo": "sustantivo"
+   },
+   {
+    "caracter": "点",
+    "pinyin": "diǎn",
+    "significado": "hora, en punto",
+    "tipo": "clasificador",
+    "significado_generado": true
+   },
+   {
+    "caracter": "分",
+    "pinyin": "fēn",
+    "significado": "minuto",
+    "tipo": "clasificador",
+    "significado_generado": true
+   },
+   {
+    "caracter": "中午",
+    "pinyin": "zhōngwǔ",
+    "significado": "mediodía",
+    "tipo": "sustantivo",
+    "significado_generado": true
+   },
+   {
+    "caracter": "早上",
+    "pinyin": "zǎoshang",
+    "significado": "mañana (temprano)",
+    "tipo": "sustantivo",
+    "significado_generado": true
+   },
+   {
+    "caracter": "晚上",
+    "pinyin": "wǎnshang",
+    "significado": "noche, tarde-noche",
+    "tipo": "sustantivo",
+    "significado_generado": true
+   },
+   {
+    "caracter": "吃饭",
+    "pinyin": "chīfàn",
+    "significado": "comer (una comida)",
+    "tipo": "verbo",
+    "significado_generado": true
+   },
+   {
+    "caracter": "时候",
+    "pinyin": "shíhou",
+    "significado": "momento, tiempo",
+    "tipo": "sustantivo"
+   },
+   {
+    "caracter": "回",
+    "pinyin": "huí",
+    "significado": "regresar, volver",
+    "tipo": "verbo"
+   },
+   {
+    "caracter": "回家",
+    "pinyin": "huíjiā",
+    "significado": "volver a casa",
+    "tipo": "verbo"
+   },
+   {
+    "caracter": "我们",
+    "pinyin": "wǒmen",
+    "significado": "nosotros",
+    "tipo": "pronombre",
+    "significado_generado": true
+   },
+   {
+    "caracter": "电影",
+    "pinyin": "diànyǐng",
+    "significado": "película",
+    "tipo": "sustantivo"
+   },
+   {
+    "caracter": "住",
+    "pinyin": "zhù",
+    "significado": "vivir, alojarse",
+    "tipo": "verbo"
+   },
+   {
+    "caracter": "前",
+    "pinyin": "qián",
+    "significado": "antes, hace",
+    "tipo": "sustantivo"
+   }
+  ],
+  "frases": [
+   {
+    "zh": "你几点吃午饭？",
+    "origen": "ejemplo",
+    "pinyin": "Nǐ jǐ diǎn chī wǔfàn?",
+    "es": "¿A qué hora almuerzas?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你什么时候去商店？",
+    "origen": "ejemplo",
+    "pinyin": "Nǐ shénme shíhou qù shāngdiàn?",
+    "es": "¿Cuándo vas a la tienda?"
+   },
+   {
+    "zh": "我们什么时候去看电影？",
+    "origen": "ejemplo",
+    "pinyin": "Wǒmen shénme shíhou qù kàn diànyǐng?",
+    "es": "¿Cuándo vamos al cine?"
+   },
+   {
+    "zh": "星期天我有时候去看电影，有时候和朋友喝咖啡。",
+    "origen": "ejemplo",
+    "pinyin": "Xīngqītiān wǒ yǒushíhou qù kàn diànyǐng, yǒushíhou hé péngyou hē kāfēi.",
+    "es": "Los domingos a veces voy al cine y a veces tomo café con amigos",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "我明天去北京。",
+    "origen": "ejemplo",
+    "pinyin": "Wǒ míngtiān qù Běijīng.",
+    "es": "Mañana voy a Beijing",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你在北京住几天？",
+    "origen": "ejemplo",
+    "pinyin": "Nǐ zài Běijīng zhù jǐ tiān?",
+    "es": "¿Cuántos días te quedas en Beijing?"
+   },
+   {
+    "zh": "你住在哪儿？",
+    "origen": "ejemplo",
+    "pinyin": "Nǐ zhù zài nǎr?",
+    "es": "¿Dónde vives / te alojas?"
+   },
+   {
+    "zh": "你什么时候去学校？",
+    "origen": "gramatica",
+    "pinyin": "Nǐ shénme shíhou qù xuéxiào?",
+    "es": "¿Cuándo vas a la escuela?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你什么时候回北京？",
+    "origen": "gramatica",
+    "pinyin": "Nǐ shénme shíhou huí Běijīng?",
+    "es": "¿Cuándo regresas a Beijing?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你星期五前能回家吗？",
+    "origen": "gramatica",
+    "pinyin": "Nǐ xīngqīwǔ qián néng huí jiā ma?",
+    "es": "¿Puedes volver a casa antes del viernes?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "现在几点？",
+    "origen": "ejercicio",
+    "pinyin": "Xiànzài jǐ diǎn?",
+    "es": "¿Qué hora es ahora?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "他们几点吃饭？",
+    "origen": "ejercicio",
+    "pinyin": "Tāmen jǐ diǎn chīfàn?",
+    "es": "¿A qué hora comen ellos?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "爸爸什么时候回家？",
+    "origen": "ejercicio",
+    "pinyin": "Bàba shénme shíhou huí jiā?",
+    "es": "¿Cuándo vuelve papá a casa?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "他们什么时候去看电影？",
+    "origen": "ejercicio",
+    "pinyin": "Tāmen shénme shíhou qù kàn diànyǐng?",
+    "es": "¿Cuándo van ellos al cine?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "他去哪儿？什么时候能回家？",
+    "origen": "ejercicio",
+    "pinyin": "Tā qù nǎr? Shénme shíhou néng huí jiā?",
+    "es": "¿Adónde va él? ¿Cuándo puede volver a casa?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "现在十点十分。",
+    "origen": "dialogo",
+    "pinyin": "Xiànzài shí diǎn shí fēn.",
+    "es": "Ahora son las diez y diez",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "中午几点吃午饭？",
+    "origen": "dialogo",
+    "pinyin": "Zhōngwǔ jǐ diǎn chī wǔfàn?",
+    "es": "¿A qué hora almuerzas al mediodía?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "十二点吃饭。",
+    "origen": "dialogo",
+    "pinyin": "Shí'èr diǎn chīfàn.",
+    "es": "Como a las doce",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "中午几点吃饭？",
+    "origen": "dialogo",
+    "pinyin": "Zhōngwǔ jǐ diǎn chīfàn?",
+    "es": "¿A qué hora se come al mediodía?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "我星期一去北京。",
+    "origen": "dialogo",
+    "pinyin": "Wǒ xīngqīyī qù Běijīng.",
+    "es": "El lunes voy a Beijing",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你想在北京住几天？",
+    "origen": "dialogo",
+    "pinyin": "Nǐ xiǎng zài Běijīng zhù jǐ tiān?",
+    "es": "¿Cuántos días quieres quedarte en Beijing?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "星期五前能回家吗？",
+    "origen": "dialogo",
+    "pinyin": "Xīngqīwǔ qián néng huí jiā ma?",
+    "es": "¿Puedes volver a casa antes del viernes?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "我六点吃早饭。",
+    "origen": "generada",
+    "pinyin": "Wǒ liù diǎn chī zǎofàn.",
+    "es": "Desayuno a las seis",
+    "generada": true
+   },
+   {
+    "zh": "中午十二点我们回家。",
+    "origen": "generada",
+    "pinyin": "Zhōngwǔ shí'èr diǎn wǒmen huí jiā.",
+    "es": "Al mediodía, a las doce, volvemos a casa",
+    "generada": true
+   },
+   {
+    "zh": "下午五点他们去看电影。",
+    "origen": "generada",
+    "pinyin": "Xiàwǔ wǔ diǎn tāmen qù kàn diànyǐng.",
+    "es": "A las cinco de la tarde ellos van al cine",
+    "generada": true
+   },
+   {
+    "zh": "现在八点。",
+    "origen": "generada",
+    "pinyin": "Xiànzài bā diǎn.",
+    "es": "Ahora son las ocho",
+    "generada": true
+   },
+   {
+    "zh": "我们九点前去看电影。",
+    "origen": "generada",
+    "pinyin": "Wǒmen jiǔ diǎn qián qù kàn diànyǐng.",
+    "es": "Iremos al cine antes de las nueve",
+    "generada": true
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "titulo": "明天天气怎么样",
+  "titulo_pinyin": "Míngtiān tiānqì zěnmeyàng",
+  "titulo_es": "¿Qué tiempo hará mañana?",
+  "fuente": "HSK1-L12.pptx",
+  "vocabulario": [
+   {
+    "caracter": "天气",
+    "pinyin": "tiānqì",
+    "significado": "tiempo (clima)",
+    "tipo": "sustantivo",
+    "significado_generado": true
+   },
+   {
+    "caracter": "怎么样",
+    "pinyin": "zěnmeyàng",
+    "significado": "¿cómo?, ¿qué tal?",
+    "tipo": "pronombre"
+   },
+   {
+    "caracter": "身体",
+    "pinyin": "shēntǐ",
+    "significado": "cuerpo, salud",
+    "tipo": "sustantivo"
+   },
+   {
+    "caracter": "下",
+    "pinyin": "xià",
+    "significado": "bajar, caer",
+    "tipo": "verbo"
+   },
+   {
+    "caracter": "雨",
+    "pinyin": "yǔ",
+    "significado": "lluvia",
+    "tipo": "sustantivo"
+   },
+   {
+    "caracter": "下雨",
+    "pinyin": "xiàyǔ",
+    "significado": "llover",
+    "tipo": "verbo"
+   },
+   {
+    "caracter": "热",
+    "pinyin": "rè",
+    "significado": "caliente, calor",
+    "tipo": "adjetivo"
+   },
+   {
+    "caracter": "冷",
+    "pinyin": "lěng",
+    "significado": "frío",
+    "tipo": "adjetivo"
+   },
+   {
+    "caracter": "太",
+    "pinyin": "tài",
+    "significado": "muy, demasiado",
+    "tipo": "adverbio"
+   },
+   {
+    "caracter": "爱",
+    "pinyin": "ài",
+    "significado": "amar, gustar mucho",
+    "tipo": "verbo"
+   },
+   {
+    "caracter": "来",
+    "pinyin": "lái",
+    "significado": "venir",
+    "tipo": "verbo"
+   },
+   {
+    "caracter": "水",
+    "pinyin": "shuǐ",
+    "significado": "agua",
+    "tipo": "sustantivo"
+   },
+   {
+    "caracter": "水果",
+    "pinyin": "shuǐguǒ",
+    "significado": "fruta",
+    "tipo": "sustantivo"
+   },
+   {
+    "caracter": "些",
+    "pinyin": "xiē",
+    "significado": "unos, algunos",
+    "tipo": "clasificador"
+   },
+   {
+    "caracter": "小姐",
+    "pinyin": "xiǎojiě",
+    "significado": "señorita",
+    "tipo": "sustantivo",
+    "significado_generado": true
+   }
+  ],
+  "frases": [
+   {
+    "zh": "今天天气很好。",
+    "origen": "ejemplo",
+    "pinyin": "Jīntiān tiānqì hěn hǎo.",
+    "es": "Hoy hace buen tiempo"
+   },
+   {
+    "zh": "今天天气不好。",
+    "origen": "ejemplo",
+    "pinyin": "Jīntiān tiānqì bù hǎo.",
+    "es": "Hoy hace mal tiempo",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "今天天气怎么样？",
+    "origen": "ejemplo",
+    "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+    "es": "¿Qué tal el tiempo hoy?"
+   },
+   {
+    "zh": "明天天气怎么样？",
+    "origen": "ejemplo",
+    "pinyin": "Míngtiān tiānqì zěnmeyàng?",
+    "es": "¿Qué tiempo hará mañana?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "明天天气不好。",
+    "origen": "ejemplo",
+    "pinyin": "Míngtiān tiānqì bù hǎo.",
+    "es": "Mañana hará mal tiempo",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你身体怎么样？",
+    "origen": "ejemplo",
+    "pinyin": "Nǐ shēntǐ zěnmeyàng?",
+    "es": "¿Cómo estás de salud?"
+   },
+   {
+    "zh": "我身体很好。",
+    "origen": "ejemplo",
+    "pinyin": "Wǒ shēntǐ hěn hǎo.",
+    "es": "Estoy muy bien de salud",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "我很冷。",
+    "origen": "ejemplo",
+    "pinyin": "Wǒ hěn lěng.",
+    "es": "Tengo frío",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你的汉语怎么样？",
+    "origen": "gramatica",
+    "pinyin": "Nǐ de Hànyǔ zěnmeyàng?",
+    "es": "¿Qué tal tu chino?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你妈妈身体怎么样？我妈妈身体很好。",
+    "origen": "gramatica",
+    "pinyin": "Nǐ māma shēntǐ zěnmeyàng? Wǒ māma shēntǐ hěn hǎo.",
+    "es": "¿Cómo está de salud tu mamá? Mi mamá está muy bien de salud",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "我太热了！",
+    "origen": "ejemplo",
+    "pinyin": "Wǒ tài rè le!",
+    "es": "¡Tengo demasiado calor!",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "太热了。",
+    "origen": "gramatica",
+    "pinyin": "Tài rè le.",
+    "es": "Hace demasiado calor",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "天气太冷了。",
+    "origen": "gramatica",
+    "pinyin": "Tiānqì tài lěng le.",
+    "es": "Hace demasiado frío",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "我身体不太好。",
+    "origen": "gramatica",
+    "pinyin": "Wǒ shēntǐ bú tài hǎo.",
+    "es": "No estoy muy bien de salud",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "这是我的爱人。",
+    "origen": "ejemplo",
+    "pinyin": "Zhè shì wǒ de àiren.",
+    "es": "Este es mi esposo (o esposa)",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你爱喝咖啡吗？我不太爱喝咖啡。",
+    "origen": "ejemplo",
+    "pinyin": "Nǐ ài hē kāfēi ma? Wǒ bú tài ài hē kāfēi.",
+    "es": "¿Te gusta tomar café? A mí no me gusta mucho el café",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "我们来学校学习。",
+    "origen": "ejemplo",
+    "pinyin": "Wǒmen lái xuéxiào xuéxí.",
+    "es": "Venimos a la escuela a estudiar",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "明天你来我家吗？",
+    "origen": "ejemplo",
+    "pinyin": "Míngtiān nǐ lái wǒ jiā ma?",
+    "es": "¿Vienes a mi casa mañana?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "明天你会来吗？",
+    "origen": "ejemplo",
+    "pinyin": "Míngtiān nǐ huì lái ma?",
+    "es": "¿Vendrás mañana?"
+   },
+   {
+    "zh": "我会来。",
+    "origen": "ejemplo",
+    "pinyin": "Wǒ huì lái.",
+    "es": "Vendré",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "明天会下雨吗？",
+    "origen": "ejemplo",
+    "pinyin": "Míngtiān huì xiàyǔ ma?",
+    "es": "¿Lloverá mañana?"
+   },
+   {
+    "zh": "不会下雨。",
+    "origen": "ejemplo",
+    "pinyin": "Bú huì xiàyǔ.",
+    "es": "No lloverá",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你爱吃水果吗？我爱吃水果。",
+    "origen": "ejemplo",
+    "pinyin": "Nǐ ài chī shuǐguǒ ma? Wǒ ài chī shuǐguǒ.",
+    "es": "¿Te gusta comer fruta? Me gusta comer fruta",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你爱吃什么水果？我不爱吃水果。",
+    "origen": "ejemplo",
+    "pinyin": "Nǐ ài chī shénme shuǐguǒ? Wǒ bú ài chī shuǐguǒ.",
+    "es": "¿Qué fruta te gusta comer? No me gusta la fruta",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "我有一些中国朋友。",
+    "origen": "ejemplo",
+    "pinyin": "Wǒ yǒu yìxiē Zhōngguó péngyou.",
+    "es": "Tengo algunos amigos chinos",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "这些书是我的，那些书是我朋友的。",
+    "origen": "ejemplo",
+    "pinyin": "Zhèxiē shū shì wǒ de, nàxiē shū shì wǒ péngyou de.",
+    "es": "Estos libros son míos y esos libros son de mi amigo",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "昨天北京下雨了。",
+    "origen": "ejemplo",
+    "pinyin": "Zuótiān Běijīng xiàyǔ le.",
+    "es": "Ayer llovió en Beijing",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "我们来学校学习汉语。",
+    "origen": "ejemplo",
+    "pinyin": "Wǒmen lái xuéxiào xuéxí Hànyǔ.",
+    "es": "Venimos a la escuela a estudiar chino",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "他今天不来学校。",
+    "origen": "ejemplo",
+    "pinyin": "Tā jīntiān bù lái xuéxiào.",
+    "es": "Hoy él no viene a la escuela",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "身体好吗？",
+    "origen": "ejemplo",
+    "pinyin": "Shēntǐ hǎo ma?",
+    "es": "¿Estás bien de salud?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "身体好不好？",
+    "origen": "ejemplo",
+    "pinyin": "Shēntǐ hǎo bu hǎo?",
+    "es": "¿Estás bien de salud o no?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "身体怎么样？",
+    "origen": "ejemplo",
+    "pinyin": "Shēntǐ zěnmeyàng?",
+    "es": "¿Cómo está tu salud?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "这是什么水果？",
+    "origen": "ejemplo",
+    "pinyin": "Zhè shì shénme shuǐguǒ?",
+    "es": "¿Qué fruta es esta?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你爱吃什么水果？",
+    "origen": "ejemplo",
+    "pinyin": "Nǐ ài chī shénme shuǐguǒ?",
+    "es": "¿Qué fruta te gusta comer?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "爸爸八点前会回家吗？",
+    "origen": "gramatica",
+    "pinyin": "Bàba bā diǎn qián huì huí jiā ma?",
+    "es": "¿Volverá papá a casa antes de las ocho?"
+   },
+   {
+    "zh": "明天她会来吗？",
+    "origen": "gramatica",
+    "pinyin": "Míngtiān tā huì lái ma?",
+    "es": "¿Vendrá ella mañana?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "她会来。",
+    "origen": "gramatica",
+    "pinyin": "Tā huì lái.",
+    "es": "Ella vendrá"
+   },
+   {
+    "zh": "今天会下雨吗？",
+    "origen": "gramatica",
+    "pinyin": "Jīntiān huì xiàyǔ ma?",
+    "es": "¿Lloverá hoy?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "今天不会下雨。",
+    "origen": "gramatica",
+    "pinyin": "Jīntiān bú huì xiàyǔ.",
+    "es": "Hoy no lloverá",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "昨天北京的天气怎么样？",
+    "origen": "ejercicio",
+    "pinyin": "Zuótiān Běijīng de tiānqì zěnmeyàng?",
+    "es": "¿Qué tal estuvo ayer el tiempo en Beijing?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "昨天天气怎么样？",
+    "origen": "ejercicio",
+    "pinyin": "Zuótiān tiānqì zěnmeyàng?",
+    "es": "¿Qué tal estuvo el tiempo ayer?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "王小姐会来吗？",
+    "origen": "ejercicio",
+    "pinyin": "Wáng xiǎojiě huì lái ma?",
+    "es": "¿Vendrá la señorita Wang?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "他身体怎么样？",
+    "origen": "ejercicio",
+    "pinyin": "Tā shēntǐ zěnmeyàng?",
+    "es": "¿Cómo está él de salud?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "不爱吃饭。",
+    "origen": "ejercicio",
+    "pinyin": "Bú ài chīfàn.",
+    "es": "No tengo ganas de comer",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你多喝水。",
+    "origen": "ejercicio",
+    "pinyin": "Nǐ duō hē shuǐ.",
+    "es": "Bebe mucha agua",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "明天呢？明天天气怎么样？",
+    "origen": "dialogo",
+    "pinyin": "Míngtiān ne? Míngtiān tiānqì zěnmeyàng?",
+    "es": "¿Y mañana? ¿Qué tiempo hará mañana?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "明天天气很好，不冷不热。",
+    "origen": "dialogo",
+    "pinyin": "Míngtiān tiānqì hěn hǎo, bù lěng bú rè.",
+    "es": "Mañana hará buen tiempo, ni frío ni calor",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "王小姐今天会来吗？",
+    "origen": "dialogo",
+    "pinyin": "Wáng xiǎojiě jīntiān huì lái ma?",
+    "es": "¿Vendrá hoy la señorita Wang?",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "不会来，天气太冷了。",
+    "origen": "dialogo",
+    "pinyin": "Bú huì lái, tiānqì tài lěng le.",
+    "es": "No vendrá; hace demasiado frío",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "我身体不太好。天气太热了，不爱吃饭。",
+    "origen": "dialogo",
+    "pinyin": "Wǒ shēntǐ bú tài hǎo. Tiānqì tài rè le, bú ài chīfàn.",
+    "es": "No estoy muy bien de salud. Hace demasiado calor y no tengo ganas de comer",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "谢谢你，医生。",
+    "origen": "dialogo",
+    "pinyin": "Xièxie nǐ, yīshēng.",
+    "es": "Gracias, doctor",
+    "traduccion_generada": true
+   },
+   {
+    "zh": "你多吃些水果，多喝水。",
+    "origen": "dialogo",
+    "pinyin": "Nǐ duō chī xiē shuǐguǒ, duō hē shuǐ.",
+    "es": "Come más fruta y bebe mucha agua",
+    "traduccion_generada": true
+   }
+  ]
  }
 ];

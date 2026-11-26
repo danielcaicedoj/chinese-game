@@ -56,6 +56,11 @@
       </div>
     </div>
 
+    <div class="setup-block">
+      <h2>3. Dificultad extra</h2>
+      <label class="toggle"><input type="checkbox" class="opt-hide-pinyin"> 🙈 Ocultar pinyin hasta responder (más difícil)</label>
+    </div>
+
     <button id="btn-start" class="btn-primary" disabled>Comenzar partida</button>
     <p id="setup-error" class="setup-error"></p>
   </div>
@@ -77,7 +82,7 @@
   </div>
 
   <div class="lesson-options">
-    <label class="toggle"><input type="checkbox" id="opt-pinyin" checked> Mostrar pinyin</label>
+    <label class="toggle"><input type="checkbox" class="opt-hide-pinyin"> 🙈 Ocultar pinyin hasta responder</label>
     <label class="toggle"><input type="checkbox" id="opt-challenge"> ⏱ Desafío (con tiempo)</label>
   </div>
 
@@ -95,7 +100,7 @@
   <div class="lesson-meta">
     <span id="lesson-title" class="lesson-title"></span>
     <span class="lesson-xp">XP <strong id="lesson-xp">0</strong> <span id="lesson-mult" class="multiplier-label">x1.0</span></span>
-    <button id="lesson-pinyin-toggle" class="btn-secondary" type="button" title="Mostrar u ocultar el pinyin">拼音</button>
+    <button id="lesson-pinyin-toggle" class="btn-secondary" type="button" title="Ocultar el pinyin hasta responder (activar/desactivar)">拼音</button>
   </div>
   <div id="lesson-timer" class="timer-track" style="display:none"><div id="lesson-timer-bar" class="timer-bar"></div></div>
   <div id="exercise" class="exercise"></div>

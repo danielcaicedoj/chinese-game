@@ -103,10 +103,13 @@
   };
 
   function applyPinyinSetting() {
-    var on = progress.getShowPinyin();
-    document.body.classList.toggle("hide-pinyin", !on);
-    var cb = $("opt-pinyin");
-    if (cb) cb.checked = on;
+    // Modo difícil: "showPinyin" = false → el pinyin de las opciones se
+    // oculta hasta responder. Una sola preferencia para Jugar y Lección.
+    var hide = !progress.getShowPinyin();
+    document.body.classList.toggle("hide-pinyin", hide);
+    document.querySelectorAll(".opt-hide-pinyin").forEach(function (cb) {
+      cb.checked = hide;
+    });
   }
 
   // ----------------------------------------------------- selección de lecciones
@@ -134,7 +137,7 @@
       card.type = "button";
       card.disabled = !unlocked;
 
-      card.appendChild(el("div", "lesson-num", unlocked ? String(i + 1) : "🔒"));
+      card.appendChild(el("div", "lesson-num", unlocked ? String(lesson.id) : "🔒"));
 
       var body = el("div", "lesson-body");
       body.appendChild(el("div", "lesson-card-title", lesson.titulo));
@@ -180,7 +183,7 @@
     }
     ui.lesson = lesson;
     ui.session = S.create({ exercises: exercises, challenge: progress.getChallenge() });
-    $("lesson-title").textContent = "Lección " + (IDS.indexOf(lessonId) + 1) + " · " + (lesson.titulo_es || lesson.titulo);
+    $("lesson-title").textContent = "Lección " + lessonId + " · " + (lesson.titulo_es || lesson.titulo);
     $("lesson-timer").style.display = progress.getChallenge() ? "" : "none";
     showScreen("screen-lesson");
     renderExercise();
@@ -513,6 +516,7 @@
   function finishExercise(ok, secondsLeft, timeout) {
     var result = ui.session.submit(ok, { secondsLeft: secondsLeft, timeout: timeout });
     var ex = ui.current.exercise;
+    $("exercise").classList.add("revealed"); // muestra el pinyin en modo difícil
     renderHud();
     flash(ok ? "correct" : "incorrect");
 
@@ -623,9 +627,11 @@
 
   // ------------------------------------------------------------------ ajustes
 
-  $("opt-pinyin").addEventListener("change", function (e) {
-    progress.setShowPinyin(e.target.checked);
-    applyPinyinSetting();
+  document.querySelectorAll(".opt-hide-pinyin").forEach(function (cb) {
+    cb.addEventListener("change", function (e) {
+      progress.setShowPinyin(!e.target.checked);
+      applyPinyinSetting();
+    });
   });
   $("opt-challenge").addEventListener("change", function (e) {
     progress.setChallenge(e.target.checked);

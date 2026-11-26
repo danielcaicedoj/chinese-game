@@ -1,0 +1,287 @@
+{
+  "id": 11,
+  "titulo": "现在几点",
+  "titulo_pinyin": "Xiànzài jǐ diǎn",
+  "titulo_es": "¿Qué hora es?",
+  "fuente": "HSK1-L11.pptx",
+  "vocabulario": [
+    {
+      "caracter": "现在",
+      "pinyin": "xiànzài",
+      "significado": "ahora",
+      "tipo": "sustantivo"
+    },
+    {
+      "caracter": "点",
+      "pinyin": "diǎn",
+      "significado": "hora, en punto",
+      "tipo": "clasificador",
+      "significado_generado": true
+    },
+    {
+      "caracter": "分",
+      "pinyin": "fēn",
+      "significado": "minuto",
+      "tipo": "clasificador",
+      "significado_generado": true
+    },
+    {
+      "caracter": "中午",
+      "pinyin": "zhōngwǔ",
+      "significado": "mediodía",
+      "tipo": "sustantivo",
+      "significado_generado": true
+    },
+    {
+      "caracter": "早上",
+      "pinyin": "zǎoshang",
+      "significado": "mañana (temprano)",
+      "tipo": "sustantivo",
+      "significado_generado": true
+    },
+    {
+      "caracter": "晚上",
+      "pinyin": "wǎnshang",
+      "significado": "noche, tarde-noche",
+      "tipo": "sustantivo",
+      "significado_generado": true
+    },
+    {
+      "caracter": "吃饭",
+      "pinyin": "chīfàn",
+      "significado": "comer (una comida)",
+      "tipo": "verbo",
+      "significado_generado": true
+    },
+    {
+      "caracter": "时候",
+      "pinyin": "shíhou",
+      "significado": "momento, tiempo",
+      "tipo": "sustantivo"
+    },
+    {
+      "caracter": "回",
+      "pinyin": "huí",
+      "significado": "regresar, volver",
+      "tipo": "verbo"
+    },
+    {
+      "caracter": "回家",
+      "pinyin": "huíjiā",
+      "significado": "volver a casa",
+      "tipo": "verbo"
+    },
+    {
+      "caracter": "我们",
+      "pinyin": "wǒmen",
+      "significado": "nosotros",
+      "tipo": "pronombre",
+      "significado_generado": true
+    },
+    {
+      "caracter": "电影",
+      "pinyin": "diànyǐng",
+      "significado": "película",
+      "tipo": "sustantivo"
+    },
+    {
+      "caracter": "住",
+      "pinyin": "zhù",
+      "significado": "vivir, alojarse",
+      "tipo": "verbo"
+    },
+    {
+      "caracter": "前",
+      "pinyin": "qián",
+      "significado": "antes, hace",
+      "tipo": "sustantivo"
+    }
+  ],
+  "frases": [
+    {
+      "zh": "你几点吃午饭？",
+      "origen": "ejemplo",
+      "pinyin": "Nǐ jǐ diǎn chī wǔfàn?",
+      "es": "¿A qué hora almuerzas?",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "你什么时候去商店？",
+      "origen": "ejemplo",
+      "pinyin": "Nǐ shénme shíhou qù shāngdiàn?",
+      "es": "¿Cuándo vas a la tienda?"
+    },
+    {
+      "zh": "我们什么时候去看电影？",
+      "origen": "ejemplo",
+      "pinyin": "Wǒmen shénme shíhou qù kàn diànyǐng?",
+      "es": "¿Cuándo vamos al cine?"
+    },
+    {
+      "zh": "星期天我有时候去看电影，有时候和朋友喝咖啡。",
+      "origen": "ejemplo",
+      "pinyin": "Xīngqītiān wǒ yǒushíhou qù kàn diànyǐng, yǒushíhou hé péngyou hē kāfēi.",
+      "es": "Los domingos a veces voy al cine y a veces tomo café con amigos",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "我明天去北京。",
+      "origen": "ejemplo",
+      "pinyin": "Wǒ míngtiān qù Běijīng.",
+      "es": "Mañana voy a Beijing",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "你在北京住几天？",
+      "origen": "ejemplo",
+      "pinyin": "Nǐ zài Běijīng zhù jǐ tiān?",
+      "es": "¿Cuántos días te quedas en Beijing?"
+    },
+    {
+      "zh": "你住在哪儿？",
+      "origen": "ejemplo",
+      "pinyin": "Nǐ zhù zài nǎr?",
+      "es": "¿Dónde vives / te alojas?"
+    },
+    {
+      "zh": "你什么时候去学校？",
+      "origen": "gramatica",
+      "pinyin": "Nǐ shénme shíhou qù xuéxiào?",
+      "es": "¿Cuándo vas a la escuela?",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "你什么时候回北京？",
+      "origen": "gramatica",
+      "pinyin": "Nǐ shénme shíhou huí Běijīng?",
+      "es": "¿Cuándo regresas a Beijing?",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "你星期五前能回家吗？",
+      "origen": "gramatica",
+      "pinyin": "Nǐ xīngqīwǔ qián néng huí jiā ma?",
+      "es": "¿Puedes volver a casa antes del viernes?",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "现在几点？",
+      "origen": "ejercicio",
+      "pinyin": "Xiànzài jǐ diǎn?",
+      "es": "¿Qué hora es ahora?",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "他们几点吃饭？",
+      "origen": "ejercicio",
+      "pinyin": "Tāmen jǐ diǎn chīfàn?",
+      "es": "¿A qué hora comen ellos?",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "爸爸什么时候回家？",
+      "origen": "ejercicio",
+      "pinyin": "Bàba shénme shíhou huí jiā?",
+      "es": "¿Cuándo vuelve papá a casa?",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "他们什么时候去看电影？",
+      "origen": "ejercicio",
+      "pinyin": "Tāmen shénme shíhou qù kàn diànyǐng?",
+      "es": "¿Cuándo van ellos al cine?",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "他去哪儿？什么时候能回家？",
+      "origen": "ejercicio",
+      "pinyin": "Tā qù nǎr? Shénme shíhou néng huí jiā?",
+      "es": "¿Adónde va él? ¿Cuándo puede volver a casa?",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "现在十点十分。",
+      "origen": "dialogo",
+      "pinyin": "Xiànzài shí diǎn shí fēn.",
+      "es": "Ahora son las diez y diez",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "中午几点吃午饭？",
+      "origen": "dialogo",
+      "pinyin": "Zhōngwǔ jǐ diǎn chī wǔfàn?",
+      "es": "¿A qué hora almuerzas al mediodía?",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "十二点吃饭。",
+      "origen": "dialogo",
+      "pinyin": "Shí'èr diǎn chīfàn.",
+      "es": "Como a las doce",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "中午几点吃饭？",
+      "origen": "dialogo",
+      "pinyin": "Zhōngwǔ jǐ diǎn chīfàn?",
+      "es": "¿A qué hora se come al mediodía?",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "我星期一去北京。",
+      "origen": "dialogo",
+      "pinyin": "Wǒ xīngqīyī qù Běijīng.",
+      "es": "El lunes voy a Beijing",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "你想在北京住几天？",
+      "origen": "dialogo",
+      "pinyin": "Nǐ xiǎng zài Běijīng zhù jǐ tiān?",
+      "es": "¿Cuántos días quieres quedarte en Beijing?",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "星期五前能回家吗？",
+      "origen": "dialogo",
+      "pinyin": "Xīngqīwǔ qián néng huí jiā ma?",
+      "es": "¿Puedes volver a casa antes del viernes?",
+      "traduccion_generada": true
+    },
+    {
+      "zh": "我六点吃早饭。",
+      "origen": "generada",
+      "pinyin": "Wǒ liù diǎn chī zǎofàn.",
+      "es": "Desayuno a las seis",
+      "generada": true
+    },
+    {
+      "zh": "中午十二点我们回家。",
+      "origen": "generada",
+      "pinyin": "Zhōngwǔ shí'èr diǎn wǒmen huí jiā.",
+      "es": "Al mediodía, a las doce, volvemos a casa",
+      "generada": true
+    },
+    {
+      "zh": "下午五点他们去看电影。",
+      "origen": "generada",
+      "pinyin": "Xiàwǔ wǔ diǎn tāmen qù kàn diànyǐng.",
+      "es": "A las cinco de la tarde ellos van al cine",
+      "generada": true
+    },
+    {
+      "zh": "现在八点。",
+      "origen": "generada",
+      "pinyin": "Xiànzài bā diǎn.",
+      "es": "Ahora son las ocho",
+      "generada": true
+    },
+    {
+      "zh": "我们九点前去看电影。",
+      "origen": "generada",
+      "pinyin": "Wǒmen jiǔ diǎn qián qù kàn diànyǐng.",
+      "es": "Iremos al cine antes de las nueve",
+      "generada": true
+    }
+  ]
+}

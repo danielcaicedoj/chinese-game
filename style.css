@@ -507,7 +507,10 @@ h1 span {
 
 /* ===================== Modo Lección ===================== */
 
-.hide-pinyin .py { display: none !important; }
+/* Modo difícil: el pinyin de las opciones se oculta hasta que se responde.
+   (.revealed se añade al contenedor al contestar o al acabarse el tiempo.) */
+body.hide-pinyin .options-grid:not(.revealed) .option-btn > .py { display: none; }
+body.hide-pinyin .exercise:not(.revealed) .opt-py { visibility: hidden; }
 
 .lesson-stats {
   display: flex;

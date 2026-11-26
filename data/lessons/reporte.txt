@@ -10,6 +10,8 @@ Leccion  7 今天几号: 14 palabras, 41 frases (33 con traduccion generada, 0 f
 Leccion  8 我想喝茶: 23 palabras, 42 frases (39 con traduccion generada, 0 frases generadas)
 Leccion  9 你儿子在哪儿工作: 17 palabras, 40 frases (36 con traduccion generada, 0 frases generadas)
 Leccion 10 我能坐这儿吗: 13 palabras, 40 frases (40 con traduccion generada, 0 frases generadas)
+Leccion 11 现在几点: 14 palabras, 27 frases (18 con traduccion generada, 5 frases generadas)
+Leccion 12 明天天气怎么样: 15 palabras, 52 frases (45 con traduccion generada, 0 frases generadas)
 
 INCONSISTENCIAS / REVISAR
  - [HSK1-L1.pptx] omitida (SKIP_LESSONS: leccion de fonetica)
@@ -54,3 +56,15 @@ INCONSISTENCIAS / REVISAR
  - [L10] '词典' no aparece como palabra en el PPTX (valor manual de lessons_extra.json)
  - [L10] pinyin de frase corregido: 他坐在沙发上。  PPTX 'shafa' -> 'Tā zuò zài shāfā shàng.'
  - [L10] pinyin de frase corregido: 杯子在桌子里。  PPTX 'Bēizi zài zhuōzi li' -> 'Bēizi zài zhuōzi lǐ.'
+ - [L11] pinyin distinto en '回家': PPTX 'jiā' -> final 'huíjiā'
+ - [L11] pinyin de frase corregido: 他去哪儿？什么时候能回家？  PPTX 'Tā qù nǎr? Shénme shíou néng huíjiā?' -> 'Tā qù nǎr? Shénme shíhou néng huí jiā?'
+ - [L11] pinyin de frase corregido: 中午几点吃午饭？  PPTX 'Zhōngwǔ jǐ diǎn chīfàn' -> 'Zhōngwǔ jǐ diǎn chī wǔfàn?'
+ - [L12] pinyin de frase corregido: 今天天气很好。  PPTX 'jīntiān' -> 'Jīntiān tiānqì hěn hǎo.'
+ - [L12] pinyin de frase corregido: 明天天气怎么样？  PPTX 'tiānqì' -> 'Míngtiān tiānqì zěnmeyàng?'
+ - [L12] pinyin de frase corregido: 你的汉语怎么样？  PPTX 'hànyǔ' -> 'Nǐ de Hànyǔ zěnmeyàng?'
+ - [L12] pinyin de frase corregido: 你妈妈身体怎么样？我妈妈身体很好。  PPTX 'shēntǐ' -> 'Nǐ māma shēntǐ zěnmeyàng? Wǒ māma shēntǐ hěn hǎo.'
+ - [L12] pinyin de frase corregido: 你爱喝咖啡吗？我不太爱喝咖啡。  PPTX 'kāfēi' -> 'Nǐ ài hē kāfēi ma? Wǒ bú tài ài hē kāfēi.'
+ - [L12] pinyin de frase corregido: 我们来学校学习。  PPTX 'xuéxí' -> 'Wǒmen lái xuéxiào xuéxí.'
+ - [L12] pinyin de frase corregido: 明天她会来吗？  PPTX 'mingtian ta hui lái ma' -> 'Míngtiān tā huì lái ma?'
+ - [L12] pinyin de frase corregido: 今天会下雨吗？  PPTX 'jintian hui xiayu ma' -> 'Jīntiān huì xiàyǔ ma?'
+ - [L12] pinyin de frase corregido: 王小姐会来吗？  PPTX 'Wáng xiáojiě huì lái ma?' -> 'Wáng xiǎojiě huì lái ma?'

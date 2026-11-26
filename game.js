@@ -403,11 +403,16 @@
 
     const options = buildOptions(currentTarget);
     optionsGrid.innerHTML = "";
+    optionsGrid.classList.remove("revealed");
     options.forEach((opt) => {
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "option-btn";
-      btn.textContent = `${opt.meaning} (${opt.pinyin})`;
+      btn.appendChild(document.createTextNode(opt.meaning));
+      const py = document.createElement("span");
+      py.className = "py";
+      py.textContent = ` (${opt.pinyin})`;
+      btn.appendChild(py);
       btn.dataset.correct = String(opt.char === currentTarget.char);
       btn.addEventListener("click", () => handleAnswer(btn, opt.char === currentTarget.char));
       optionsGrid.appendChild(btn);
@@ -456,6 +461,7 @@
   }
 
   function disableOptions() {
+    optionsGrid.classList.add("revealed"); // muestra el pinyin en modo difícil
     optionsGrid.querySelectorAll(".option-btn").forEach((b) => (b.disabled = true));
   }
 
