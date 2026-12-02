@@ -329,31 +329,37 @@
     return item;
   }
 
+  // Sin significados ni pinyin repetidos entre opciones (ver js/options.js).
   function buildOptions(target) {
-    const others = pool.filter((c) => c.char !== target.char);
-    const shuffledOthers = shuffle(others);
-    const distractors = [];
-    const usedMeanings = new Set([target.meaning]);
-
-    for (const c of shuffledOthers) {
-      if (distractors.length >= 3) break;
-      if (usedMeanings.has(c.meaning)) continue;
-      distractors.push(c);
-      usedMeanings.add(c.meaning);
-    }
-
-    if (distractors.length < 3) {
-      const fallback = shuffle(ALL_CHARS.filter((c) => c.char !== target.char));
-      for (const c of fallback) {
-        if (distractors.length >= 3) break;
-        if (usedMeanings.has(c.meaning)) continue;
-        distractors.push(c);
-        usedMeanings.add(c.meaning);
-      }
-    }
-
-    return shuffle([target, ...distractors]);
+    return window.GameOptions.buildOptions(target, pool, ALL_CHARS);
   }
+
+  // --- Preferencia: mostrar la traducción en español en las opciones ---
+  const TRANSLATION_KEY = "mandarin.jugar.mostrarTraduccion";
+  const optShowTranslation = document.getElementById("opt-show-translation");
+
+  function loadShowTranslation() {
+    try {
+      return localStorage.getItem(TRANSLATION_KEY) !== "0";
+    } catch (e) {
+      return true;
+    }
+  }
+
+  function saveShowTranslation(v) {
+    try {
+      localStorage.setItem(TRANSLATION_KEY, v ? "1" : "0");
+    } catch (e) {
+      /* almacenamiento bloqueado: la preferencia dura solo esta sesión */
+    }
+  }
+
+  let showTranslation = loadShowTranslation();
+  optShowTranslation.checked = showTranslation;
+  optShowTranslation.addEventListener("change", () => {
+    showTranslation = optShowTranslation.checked;
+    saveShowTranslation(showTranslation);
+  });
 
   // --- Flujo de partida ---
   btnStart.addEventListener("click", () => {
@@ -404,15 +410,18 @@
     const options = buildOptions(currentTarget);
     optionsGrid.innerHTML = "";
     optionsGrid.classList.remove("revealed");
+    optionsGrid.classList.toggle("no-translation", !showTranslation);
     options.forEach((opt) => {
       const btn = document.createElement("button");
       btn.type = "button";
-      btn.className = "option-btn";
-      btn.appendChild(document.createTextNode(opt.meaning));
+      btn.className = "option-btn game-option";
       const py = document.createElement("span");
-      py.className = "py";
-      py.textContent = ` (${opt.pinyin})`;
-      btn.appendChild(py);
+      py.className = "opt-pinyin";
+      py.textContent = opt.pinyin;
+      const meaning = document.createElement("span");
+      meaning.className = "opt-meaning";
+      meaning.textContent = opt.meaning;
+      btn.append(py, meaning);
       btn.dataset.correct = String(opt.char === currentTarget.char);
       btn.addEventListener("click", () => handleAnswer(btn, opt.char === currentTarget.char));
       optionsGrid.appendChild(btn);
@@ -461,7 +470,7 @@
   }
 
   function disableOptions() {
-    optionsGrid.classList.add("revealed"); // muestra el pinyin en modo difícil
+    optionsGrid.classList.add("revealed"); // revela la traducción si estaba oculta
     optionsGrid.querySelectorAll(".option-btn").forEach((b) => (b.disabled = true));
   }
 

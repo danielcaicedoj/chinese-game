@@ -499,17 +499,55 @@ h1 span {
   font-size: 0.9rem;
 }
 
+/* Opciones del modo Jugar: pinyin arriba (principal), traducción debajo. */
+.game-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 84px;
+  padding: 12px 10px;
+}
+.game-option .opt-pinyin {
+  font-size: 1.45rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--accent);
+}
+.game-option .opt-meaning {
+  font-size: 0.9rem;
+  line-height: 1.25;
+  color: var(--text-dim);
+  overflow-wrap: anywhere;
+}
+.game-option.correct .opt-pinyin,
+.game-option.incorrect .opt-pinyin,
+.game-option.correct .opt-meaning,
+.game-option.incorrect .opt-meaning { color: inherit; }
+/* Traducción oculta hasta responder (.revealed llega al contestar o al acabarse el tiempo). */
+.options-grid.no-translation:not(.revealed) .opt-meaning { display: none; }
+
+.toggle-hint {
+  margin: 6px 0 0;
+  color: var(--text-dim);
+  font-size: 0.85rem;
+}
+
 @media (max-width: 480px) {
   #character-big { font-size: 6rem; }
   .option-btn { padding: 14px 8px; font-size: 0.9rem; }
+  .game-option { padding: 10px 6px; min-height: 76px; }
+  .game-option .opt-pinyin { font-size: 1.25rem; }
+  .game-option .opt-meaning { font-size: 0.8rem; }
 }
 
 
 /* ===================== Modo Lección ===================== */
 
-/* Modo difícil: el pinyin de las opciones se oculta hasta que se responde.
-   (.revealed se añade al contenedor al contestar o al acabarse el tiempo.) */
-body.hide-pinyin .options-grid:not(.revealed) .option-btn > .py { display: none; }
+/* Modo difícil de Lección: el pinyin de las opciones se oculta hasta que se
+   responde (.revealed se añade al contenedor al contestar o al acabarse el
+   tiempo). Solo afecta a .exercise; el modo Jugar tiene su propio ajuste. */
 body.hide-pinyin .exercise:not(.revealed) .opt-py { visibility: hidden; }
 
 .lesson-stats {

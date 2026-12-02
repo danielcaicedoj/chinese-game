@@ -104,7 +104,8 @@
 
   function applyPinyinSetting() {
     // Modo difícil: "showPinyin" = false → el pinyin de las opciones se
-    // oculta hasta responder. Una sola preferencia para Jugar y Lección.
+    // oculta hasta responder. Solo afecta al modo Lección (el modo Jugar
+    // tiene su propio ajuste: mostrar u ocultar la traducción en español).
     var hide = !progress.getShowPinyin();
     document.body.classList.toggle("hide-pinyin", hide);
     document.querySelectorAll(".opt-hide-pinyin").forEach(function (cb) {

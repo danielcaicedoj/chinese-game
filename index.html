@@ -57,8 +57,9 @@
     </div>
 
     <div class="setup-block">
-      <h2>3. Dificultad extra</h2>
-      <label class="toggle"><input type="checkbox" class="opt-hide-pinyin"> 🙈 Ocultar pinyin hasta responder (más difícil)</label>
+      <h2>3. Opciones de respuesta</h2>
+      <label class="toggle"><input type="checkbox" id="opt-show-translation" checked> 📖 Mostrar traducción en español</label>
+      <p class="toggle-hint">Desactívala para reconocer el carácter solo por su pinyin; la traducción se revela al responder.</p>
     </div>
 
     <button id="btn-start" class="btn-primary" disabled>Comenzar partida</button>
@@ -170,6 +171,7 @@
 <script src="js/lessons/session.js"></script>
 <script src="js/lessons/progress.js"></script>
 <script src="js/lessons/ui.js"></script>
+<script src="js/options.js"></script>
 <script src="game.js"></script>
 <script>
   if ("serviceWorker" in navigator) {

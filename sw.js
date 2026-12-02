@@ -1,4 +1,4 @@
-const CACHE_NAME = "chinese-game-v3";
+const CACHE_NAME = "chinese-game-v4";
 
 const PRECACHE_URLS = [
   "./",
@@ -12,6 +12,7 @@ const PRECACHE_URLS = [
   "js/lessons/session.js",
   "js/lessons/progress.js",
   "js/lessons/ui.js",
+  "js/options.js",
   "manifest.json",
   "icons/icon-192.png",
   "icons/icon-512.png",
