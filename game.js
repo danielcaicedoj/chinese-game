@@ -13,6 +13,7 @@
     game: document.getElementById("screen-game"),
     end: document.getElementById("screen-end"),
     review: document.getElementById("screen-review"),
+    hanzi: document.getElementById("screen-hanzi"),
   };
 
   const modeTabs = document.querySelectorAll(".mode-tab");
@@ -183,9 +184,14 @@
 
   // --- Modo Jugar / Repaso ---
   function setMode(newMode) {
+    modeTabs.forEach((tab) => tab.classList.toggle("active", tab.dataset.mode === newMode));
+    if (newMode === "hanzi") {
+      window.HanziList.render();
+      showScreen("hanzi");
+      return;
+    }
     mode = newMode;
     showScreen("setup");
-    modeTabs.forEach((tab) => tab.classList.toggle("active", tab.dataset.mode === newMode));
     playOptions.style.display = newMode === "review" ? "none" : "";
     modeSubtitle.textContent =
       newMode === "review"
@@ -584,4 +590,6 @@
   renderTopLevels();
   updateStartButtonState();
   updateTotalPoints();
+  // index.html#hanzi abre directamente la sección Hanzi (p. ej. al volver de una ficha).
+  if (location.hash === "#hanzi") setMode("hanzi");
 })();
