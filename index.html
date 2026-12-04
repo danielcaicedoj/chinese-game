@@ -26,6 +26,7 @@
     <button type="button" class="mode-tab active" data-mode="play">🎮 Jugar</button>
     <button type="button" class="mode-tab" data-mode="review">📖 Repaso</button>
     <button type="button" class="mode-tab" data-mode="lesson">🎓 Lección</button>
+    <button type="button" class="mode-tab" data-mode="hanzi">🈶 Hanzi</button>
   </div>
   <p class="total-points">⭐ Puntos totales: <strong id="total-points">0</strong></p>
 
@@ -57,8 +58,9 @@
     </div>
 
     <div class="setup-block">
-      <h2>3. Dificultad extra</h2>
-      <label class="toggle"><input type="checkbox" class="opt-hide-pinyin"> 🙈 Ocultar pinyin hasta responder (más difícil)</label>
+      <h2>3. Opciones de respuesta</h2>
+      <label class="toggle"><input type="checkbox" id="opt-show-translation" checked> 📖 Mostrar traducción en español</label>
+      <p class="toggle-hint">Desactívala para reconocer el carácter solo por su pinyin; la traducción se revela al responder.</p>
     </div>
 
     <button id="btn-start" class="btn-primary" disabled>Comenzar partida</button>
@@ -74,6 +76,7 @@
     <button type="button" class="mode-tab" data-mode="play">🎮 Jugar</button>
     <button type="button" class="mode-tab" data-mode="review">📖 Repaso</button>
     <button type="button" class="mode-tab active" data-mode="lesson">🎓 Lección</button>
+    <button type="button" class="mode-tab" data-mode="hanzi">🈶 Hanzi</button>
   </div>
 
   <div class="lesson-stats">
@@ -88,6 +91,27 @@
 
   <p id="lesson-empty" class="subtitle" style="display:none">No hay lecciones disponibles.</p>
   <div id="lesson-list" class="lesson-list"></div>
+</section>
+
+<!-- HANZI: todos los caracteres por nivel HSK -->
+<section id="screen-hanzi" class="screen">
+  <h1>汉字 <span>Aprende Chino Mandarín</span></h1>
+
+  <div class="mode-tabs">
+    <button type="button" class="mode-tab" data-mode="play">🎮 Jugar</button>
+    <button type="button" class="mode-tab" data-mode="review">📖 Repaso</button>
+    <button type="button" class="mode-tab" data-mode="lesson">🎓 Lección</button>
+    <button type="button" class="mode-tab active" data-mode="hanzi">🈶 Hanzi</button>
+  </div>
+
+  <p class="subtitle">Todos los caracteres por nivel HSK. Toca uno para abrir su ficha con el significado y el orden de los trazos.</p>
+
+  <div class="hanzi-toolbar">
+    <input type="search" id="hanzi-search" class="hanzi-search" placeholder="Buscar: 字, zi, zì o una palabra…" autocomplete="off" aria-label="Buscar caracteres">
+    <span id="hanzi-count" class="hanzi-count"></span>
+  </div>
+  <p id="hanzi-empty" class="subtitle" hidden>No hay caracteres que coincidan.</p>
+  <div id="hanzi-groups" class="hanzi-groups"></div>
 </section>
 
 <!-- LECCIÓN: sesión de ejercicios -->
@@ -170,6 +194,9 @@
 <script src="js/lessons/session.js"></script>
 <script src="js/lessons/progress.js"></script>
 <script src="js/lessons/ui.js"></script>
+<script src="js/options.js"></script>
+<script src="js/hanzi/catalog.js"></script>
+<script src="js/hanzi/list.js"></script>
 <script src="game.js"></script>
 <script>
   if ("serviceWorker" in navigator) {

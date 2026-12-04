@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hanzi · Aprende Chino Mandarín</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#101418">
+<link rel="icon" href="icons/icon-192.png">
+</head>
+<body class="hanzi-page">
+
+<main id="hanzi-detail" class="screen active hanzi-detail">
+  <div class="hanzi-detail-topbar">
+    <a id="hd-back" class="btn-secondary" href="index.html#hanzi">← Volver</a>
+    <span id="hd-level" class="stat-chip"></span>
+  </div>
+
+  <p id="hd-missing" class="subtitle" hidden>Este carácter no está en los niveles del juego.</p>
+
+  <div id="hd-card" class="hanzi-card" hidden>
+    <div class="hanzi-writer-box">
+      <svg class="hanzi-writer-grid" viewBox="0 0 100 100" aria-hidden="true">
+        <line x1="0" y1="0" x2="100" y2="100" />
+        <line x1="100" y1="0" x2="0" y2="100" />
+        <line x1="50" y1="0" x2="50" y2="100" />
+        <line x1="0" y1="50" x2="100" y2="50" />
+      </svg>
+      <div id="hd-writer" class="hanzi-writer-target" aria-label="Animación del orden de los trazos"></div>
+    </div>
+
+    <div class="hanzi-info">
+      <div class="hanzi-info-head">
+        <span id="hd-pinyin" class="hanzi-info-py"></span>
+        <button id="hd-speak" class="btn-secondary hanzi-icon-btn" type="button" title="Escuchar" hidden>🔊</button>
+      </div>
+      <p id="hd-meaning" class="hanzi-info-meaning"></p>
+      <p class="hanzi-info-meta"><span id="hd-strokes">Cargando trazos…</span></p>
+      <div class="hanzi-actions">
+        <button id="hd-animate" class="btn-primary" type="button" disabled>▶ Animar</button>
+        <button id="hd-step" class="btn-secondary" type="button" disabled>➜ Trazo a trazo</button>
+        <button id="hd-quiz" class="btn-secondary" type="button" disabled>✍️ Practicar</button>
+      </div>
+      <p id="hd-status" class="hanzi-status" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <section id="hd-steps-block" class="hanzi-steps-block" hidden>
+    <h2>Orden de los trazos</h2>
+    <div id="hd-steps" class="hanzi-steps"></div>
+  </section>
+
+  <nav class="hanzi-nav" aria-label="Caracteres vecinos del nivel">
+    <a id="hd-prev" class="btn-secondary" hidden>←</a>
+    <span id="hd-pos" class="hanzi-pos"></span>
+    <a id="hd-next" class="btn-secondary" hidden>→</a>
+  </nav>
+
+  <footer class="hanzi-credits">
+    <a id="hd-strokeorder" target="_blank" rel="noopener">Ver en StrokeOrder.com ↗</a>
+    <span>Trazos: <a href="https://hanziwriter.org" target="_blank" rel="noopener">Hanzi Writer</a> (MIT) con datos de
+    <a href="https://github.com/skishore/makemeahanzi" target="_blank" rel="noopener">Make Me a Hanzi</a> (Arphic Public License).</span>
+  </footer>
+</main>
+
+<script src="data.js"></script>
+<script src="js/hanzi/catalog.js"></script>
+<script src="js/vendor/hanzi-writer.min.js"></script>
+<script src="js/hanzi/detail.js"></script>
+</body>
+</html>
